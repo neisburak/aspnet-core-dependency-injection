@@ -1,0 +1,18 @@
+@OrderApi_HostAddress = http://localhost:5181
+
+POST {{OrderApi_HostAddress}}/api/order
+Content-Type: application/json
+Accept: application/json
+
+{
+	"customerEmail": "alice@example.com",
+	"productName": "Mechanical Keyboard",
+	"amount": 149.99
+}
+
+###
+
+GET {{OrderApi_HostAddress}}/api/order
+Accept: application/json
+
+###
